@@ -1,0 +1,731 @@
+    1  mv q4.sh ../week6-2
+    2  mv q5.sh ../week6-2
+    3  cd ..
+    4  cd week6-2
+    5  ls
+    6  git branch Q12345
+    7  git checkout Q12345
+    8  git add .
+    9  git commit -m "Q12345"
+   10  git push origin Q12345
+   11  git checkout main
+   12  gh pr merge -b Q12345
+   13  gh pr create -b Q12345
+   14  git checkout Q12345
+   15  gh pr create -B main
+   16  git status
+   17  git checkout main
+   18  git merge -B Q12345
+   19  git pr merge -B Q12345
+   20  gh pr merge -B Q12345
+   21  gh pr merge Q12345
+   22  cd ..
+   23  cd week6-2
+   24  ls
+   25  git status
+   26  ls
+   27  git pull origin main
+   28  ls
+   29  nano q7.sh
+   30  nano q8.sh
+   31  git status
+   32  git status
+   33  git add .
+   34  git commit -m "Q7 + 8"
+   35  git push origin main
+   36  ls
+   37  nano lab5.txt
+   38  ./installmongodb.sh
+   39  mongosh "mongodb+srv://cluster0.a7yj7co.mongodb.net/" --apiVersion 1 --username mcillian640_db_user
+   40  git config --global init.defaultBranch main
+   41  ls
+   42  cd devops
+   43  mkdir CA1-Q1
+   44  cd CA1-Q1
+   45  git clone pearse1104/CA1-MONDAY
+   46  git clone https://github.com/pearse1104/CA1-MONDAY
+   47  ls
+   48  cd CA1-MONDAY
+   49  ls
+   50  bash runme.txt
+   51  ls
+   52  git remote add origin git@github.com:cillian-murphy640/devopsCA1.git
+   53  git remote add secondary git@github.com:cillian-murphy640/devopsCA1.git
+   54  git add .
+   55  git commit -m "me.txt"
+   56  git push -u secondary main 
+   57  ls
+   58  gh project link 3 --owner "@me" --repo pearse1104/X00226829
+   59  gh project link 3 --owner "pearse1104" --repo pearse1104/X00226829
+   60  gh auth refresh -s read:project
+   61  gh auth login
+   62  git clone https://github.com/pearse1104/X00226829
+   63  gh auth login
+   64  gh project link 3 --owner "pearse1104" --repo pearse1104/X00226829
+   65  git clone git@github.com:pearse1104/X00226829.git
+   66  ls
+   67  cp runme.sh ./x00226829
+   68  cp ./runme.sh ./x00226829
+   69  mv runme.sh ./x00226829
+   70  ls
+   71  cp ./runme.sh ./x00226829
+   72  cp ./runme.txt ./x00226829
+   73  ls
+   74  mv runme.txt x00226829
+   75  ls
+   76  cd x00226829
+   77  cd ./x00226829
+   78  cd ./X00226829
+   79  ls
+   80  cd ..
+   81  git pull
+   82  ls
+   83  mv x00226829 runme.txt
+   84  ls
+   85  mv runme.txt ./x00226829
+   86  ls
+   87  mv x00226829 runme.txt
+   88  ls
+   89  mv ./runme.txt ./x00226829
+   90  ls
+   91  mv x00226829 runme.txt
+   92  ls
+   93  cd x00226829
+   94  cd X00226829
+   95  cd ..
+   96  ls
+   97  cp ./me.txt ./X00226829
+   98  ls
+   99  cd X00226829
+  100  ls
+  101  git add .
+  102  git commit -m "me.txt and runme.txt" 
+  103  git push -u origin main 
+  104  git branch ca1branch
+  105  nano me.txt
+  106  git add .
+  107  git commit -m "ca1ver2"
+  108  git push -u origin ca1branch
+  109  git checkout main
+  110  git merge ca1branch
+  111  git status
+  112  checkout ca1branch
+  113  git checkout ca1branch
+  114  nano me.txt
+  115  git add.
+  116  git add .
+  117  git commit -m "ca1ver2"
+  118  git push -u origin ca1branch
+  119  git checkout main
+  120  git merge ca1branch
+  121  hit history > history.txt
+  122  git history > history.txt
+  123  git log > history.txt
+  124  git add /
+  125  git add .
+  126  git gommit -m ""
+  127  git commit -m ""
+  128  git commit -m "a"
+  129  git push -u origin main
+  130  git pull
+  131  git push -u origin main -ff-only
+  132  git status
+  133  git reset
+  134  cd ..
+  135  git clone https://github.com/pearse1104/X00226829
+  136  ls
+  137  cd devops
+  138  ls
+  139  mkdir week9
+  140  cd week9
+  141  gh repo create lab9 --public
+  142  gh label create EPIC
+  143  gh label create EPIC --repo https://github.com/cillian-murphy640/lab9
+  144  gh issue create "do lab9" --repo https://github.com/cillian-murphy640/lab9 --label EPIC
+  145  gh issue create do lab9 --repo https://github.com/cillian-murphy640/lab9 --label EPIC
+  146  gh issue create EPIC --repo https://github.com/cillian-murphy640/lab9 --title "do lab9"
+  147  gh issue create --repo https://github.com/cillian-murphy640/lab9 --title "do lab9" --label EPIC
+  148  gh issue create --repo https://github.com/cillian-murphy640/lab9 --title "create validate-data script" --label enhancement --assignee "@me"
+  149  nano validate-data.sh
+  150  bash validate-data.sh "pearse mccarthy" "0831122334"
+  151  nano validate-data.sh
+  152  bash validate-data.sh "pearse mccarthy" "0831122334"
+  153  clear
+  154  nano validate-data.sh
+  155  mv validate-data.sh validate-data.py
+  156  ls
+  157  nano validate-data.py
+  158  bash validate-data.py "pearse mccarthy" "0831122334"
+  159  python3 validate-data.py "pearse mccarthy" "0831122334"
+  160  python3 validate-data.py "pearse mccarthy" "08311223344"
+  161  python3 validate-data.py "pearseT mccarthy" "08311223344"
+  162  gh issue create --repo https://github.com/cillian-murphy640/lab9 --title "create yaml test script" --label enhancement --assignee "@me"
+  163  cd .github
+  164  clear
+  165  git init
+  166  cd .github
+  167  clear
+  168  git clone git@github.com:cillian-murphy640/lab9.git
+  169  git status
+  170  git init
+  171  git status
+  172  cd .github
+  173  ls
+  174  git add .
+  175  git status
+  176  ls
+  177  rmdir lab9
+  178  rm -rf lab9
+  179  ls
+  180  git init
+  181  git remote add origin git@github.com:cillian-murphy640/lab9.git
+  182  git add .
+  183  git commit -m "val data file"
+  184  git push -u origin main
+  185  git pull
+  186  ls
+  187  git add .
+  188  git commit -m "val data file"
+  189  git push -u origin main
+  190  git push --help
+  191  git push -u -ff origin main
+  192  ls
+  193  nano validate-data
+  194  nano validate-data.py
+  195  git add .
+  196  git commit 
+  197  git push origin main
+  198  nano validate-data.py
+  199  git add .
+  200  git commit -m "test2"
+  201  git push origin main
+  202  git reset 
+  203  git status
+  204  git pull
+  205  git status
+  206  git add .
+  207  git commit -m "t3"
+  208  git push origin main
+  209  cd ..
+  210  rm -rf ./week9 
+  211  mkdir week9
+  212  cd week9
+  213  git clone git@github.com:cillian-murphy640/lab9.git
+  214  ls
+  215  cd lab9
+  216  nano validate-data.py
+  217  git add .
+  218  git commit -m "edit validate"
+  219  git push origin main
+  220  git pull origin main
+  221  nano validate-data.py
+  222  git add .
+  223  git commit -m "t3 with new workflow"
+  224  git push origin main
+  225  nano validate-data.py
+  226  git pull
+  227  git pull origin main
+  228  nano validate-data.py
+  229  git add .
+  230  git commit -m "test4"
+  231  git push origin main
+  232  git branch test
+  233  git checkout test
+  234  ls
+  235  nano validate-data.py
+  236  git add .
+  237  git commit -m "test push" 
+  238  git push origin test
+  239  nano validate-data.py
+  240  git add .
+  241  git commit -m "test push2"
+  242  git push origin test
+  243  git pull
+  244  git pull origin test
+  245  nano validate-data.py
+  246  git add .
+  247  git commit -m "workflow test on branch"
+  248  git push origin test
+  249  history>history.txt
+  250  git add .
+  251  git commit -m "history copied"
+  252  git push origin test
+  253  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  254  docker exec -it redis-tutorial redis-cli
+  255  docker stop redis-tutorial
+  256  docker rm redis-tutorial
+  257  docker p
+  258  docker --help
+  259  docker images
+  260  docker ps
+  261  clear
+  262  SET auth:session:user99 "token_abc"
+  263  docker run --name redis-tutorial -p 6379:6379 -d redis:latest
+  264  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  265  docker exec -it cassandra-lab cqlsh
+  266  docker ps
+  267  docker exec -it cassandra-lab cqlsh
+  268  docker network create cassandra
+  269  docker run --rm -d --name cassandra --hostname cassandra --network cassandra cassandra
+  270  docker stop $(docker ps -aq) && docker rm $(docker ps -aq)
+  271  docker ps
+  272  docker run --name cassandra-lab -p 9042:9042 -d cassandra:latest
+  273  docker exec -it cassandra-lab cqlsh
+  274  docker ps
+  275  tar xvf doc.tar
+  276  ls
+  277  cd docker-bash
+  278  ls
+  279  docker build -t bash .
+  280  docker run -t bash
+  281  ls
+  282  cd ..
+  283  ls
+  284  cd docker-your-bash
+  285  cd ..
+  286  cd docker-bash
+  287  ls
+  288  nano dockerfile
+  289  cd ..
+  290  ls docker-your-bash
+  291  nano dockerfile
+  292  docker docker build -t bash .
+  293  docker build -t bash .
+  294  ls
+  295  cd docker-bash
+  296  nano dockerfile
+  297  ls
+  298  cd ..
+  299  cd docker-your-bash
+  300  nano dockerfile
+  301  ls
+  302  nano dockerfile
+  303  cd ..
+  304  cd docker-bash
+  305  nano dockerfile
+  306  cd ..
+  307  cd docker-your-bash
+  308  nano dockerfile
+  309  ls
+  310  nano urhellow.sh
+  311  docker build -t bash .
+  312  docker run -t bash
+  313  docker images
+  314  cd ..
+  315  ls
+  316  docker-py2test
+  317  ls
+  318  docker-py2test
+  319  cd docker-py2test
+  320  ls
+  321  docker build -t bash .
+  322  docker run -t bash
+  323  nano dockerfile
+  324  cd ..
+  325  cd docker-py3test
+  326  ls
+  327  nano dockerfile
+  328  ls
+  329  docker build -t bash .
+  330  docker run -t bash
+  331  nano dockerfile
+  332  docker ps -a
+  333  docker images
+  334  ls
+  335  cd devops
+  336  ls
+  337  mkdir week11
+  338  cd week11
+  339  git clone git@github.com:cillian-murphy640/lab11.git
+  340  ls
+  341  cd lab11
+  342  nano index.html
+  343  git pull
+  344  ls
+  345  rm index.html
+  346  ls
+  347  git pull origin main
+  348  nano index.html
+  349  git add .
+  350  git commit -m "html file"
+  351  git push -u origin main
+  352  nano index.html
+  353  git add .
+  354  git commit -m "index.html fixed"
+  355  git push -u origin main
+  356  nano index.html
+  357  git add .
+  358  git commit -m "cicd v2" 
+  359  git push -u origin main
+  360  nano index.html
+  361  git add .
+  362  git commit -m "cicd-v3"
+  363  git push -u origin main
+  364  nano hello.sh
+  365  git add .
+  366  git commit -m "bash file v1"
+  367  git push -u origin main
+  368  git pull
+  369  git reset
+  370  git reset --HEAD
+  371  git reset -HEAD
+  372  git reset -HARD
+  373  git reset --HARD
+  374  git reset --hard
+  375  ls
+  376  nano hello.sh
+  377  rm hello.sh
+  378  git pull
+  379  git status
+  380  cd ..
+  381  ls
+  382  rmdir lab11
+  383  rmdir lab11 -r
+  384  rm -rf lab11
+  385  ls
+  386  git clone git@github.com:cillian-murphy640/lab11.git
+  387  ls
+  388  cd lab11
+  389  git pull
+  390  nano hello.sh
+  391  git add .
+  392  git commit -m "bash file v1"
+  393  git push -u origin main 
+  394  nano hello.sh
+  395  git add .
+  396  git commit -m "bash file v2"
+  397  git push -u origin main
+  398  nano hello.sh
+  399  git add .
+  400  git commit -m "bash file v3" 
+  401  git push -u origin maun
+  402  git push -u origin main
+  403  nano hello.sh
+  404  git add .
+  405  git commit -m "bash file v4" 
+  406  git push -u origin main
+  407  nano hello.sh
+  408  git add .
+  409  git commit -m "bash file v5"
+  410  git push -u origin main
+  411  nano index.html
+  412  git add .
+  413  git commit -m "index.html change"
+  414  git push -u origin main 
+  415  git pull
+  416  nano index.html
+  417  git add .
+  418  git commit -m "index.html change v2"
+  419  git push -u origin main
+  420  nano index.html
+  421  git add .
+  422  git commit -m "index.html change v3"
+  423  git push -u origin main
+  424  git reset --hard
+  425  git status
+  426  git pull
+  427  git config pull.ff only
+  428  git pull
+  429  git rebase
+  430  git pull
+  431  ls
+  432  nano index.html
+  433  git add .
+  434  git commit -m "index.html change v3"
+  435  git push -u origin main
+  436  nano index.html
+  437  git pull
+  438  git add .
+  439  git commit -m "index.html file change v4"
+  440  git push -u origin main
+  441  nano index.html
+  442  nano hello.sh
+  443  git add .
+  444  git commit -m "edit both test"
+  445  git push -u origin main
+  446  nano index.html
+  447  nano hello.sh
+  448  git add .
+  449  git commit -m "edit both test 2"
+  450  git push -u origin main
+  451  git pull
+  452  nano hello.sh
+  453  nano index.html
+  454  git add .
+  455  git commit -m "edit both test 3"
+  456  git push -u origin main
+  457  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  458  couchbase:latest
+  459  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  460  clear
+  461  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  462  couchbase:latest
+  463  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210
+  464  couchbase:latest
+  465  clear
+  466  docker run -d --name cb-lab -p 8080:8091 -p 8092-8096:8092-8096 -p 11210:11210 couchbase:latest
+  467  docker exec -it cb-lab cbc cat hotel_tallaght_01 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  468  docker exec -i cb-lab cbc create hotel_dublin_02 \ -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' \ -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  469  docker exec -i cb-lab cbc create hotel_dublin_02 \ -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' \ -U couchbase://localhost/travel-sample -u Administrator -P Password --scope inventory --collection hotel
+  470  docker exec -i cb-lab cbc create hotel_dublin_02 \ -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' \ -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  471  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  472  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  473  docker exec -i cb-lab cbc upsert hotel_dublin_02 '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  474  docker -ps
+  475  docker ps
+  476  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  477  docker exec -i cb-lab cbc create hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  478  Inn","city":"Dublin","country":"Ireland","rating":4.2,"rooms_available":15}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --
+  479  collection hotel
+  480  docker exec -i cb-lab cbc upsert hotel_dublin_02 -V '{"type":"hotel","name":"Liffey View
+  481  Inn","city":"Dublin","country":"Ireland","rating":4.4,"rooms_available":12}' -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --
+  482  collection hotel
+  483  docker exec -i cb-lab cbc create promo_dublin_flash -V '{"discount":"20%","valid_city":"Dublin"}' --expiry 60 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --
+  484  collection hotel
+  485  docker exec -i cb-lab cbc create promo_dublin_flash -V '{"discount":"20%","valid_city":"Dublin"}' --expiry 60 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  486  docker exec -it cb-lab cbc cat promo_dublin_flash -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  487  docker exec -it cb-lab cbc rm hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  488  docker exec -it cb-lab cbc delete hotel_dublin_02 -U couchbase://localhost/travel-sample -u Administrator -P password --scope inventory --collection hotel
+  489  docker exec -it cb-lab cbq SELECT country, COUNT(*) AS total_hotels FROM `travel-sample`.inventory.hotel GROUP BY country ORDER BY total_hotels DESC;
+  490  docker exec -it cb-lab cbq
+  491  docker exec -it cb-lab cbq -u Administrator -P password
+  492  docker exec -it cb-lab cbq -u Administrator -p password
+  493  docker exec -it cb-lab cbq -u Administrator -p password -e https://8080-cs-219177478877-default.cs-europe-west1-iuzs.cloudshell.dev/ui/index.html#/overview/stats?commonBucket=travel-sample&scenarioZoom=minute&scenario=17hdld07q&statsHostname=all
+  494  docker exec -it cb-lab cbq -u Administrator -p password
+  495  docker rm -f cb-lab
+  496  ls
+  497  bash installmongodb.sh
+  498  mongosh "mongodb+srv://cluster0.a7yj7co.mongodb.net/" --apiVersion 1 --username mcillian640_db_user
+  499  ls
+  500  bash installmongodb.sh
+  501  ls
+  502  cd devops
+  503  ls
+  504  mkdir CA2
+  505  cd CA2
+  506  ls
+  507  clear
+  508  git clone pearse1104/DevOpsCA2q1
+  509  git clone git@github.com:pearse1104/devopsCA2q1.git
+  510  ls
+  511  cd devopsCA2q1
+  512  cd ..
+  513  ls
+  514  cd CA2
+  515  ls
+  516  git clone git@github.com:cillian-murphy640/DevopsCA2q1.git
+  517  ls
+  518  cd DevopsCA2q1
+  519  ls
+  520  cd ..
+  521  cd devopsCA2q1
+  522  ls
+  523  cp ./cicd.yml .. 
+  524  cd ..
+  525  ls
+  526  cd devopsCA2q1
+  527  ls
+  528  cp ./index.html .. 
+  529  cd ..
+  530  ls
+  531  cp ./index.html ./DevopsCA2q1
+  532  cp ./cicd.yml ./DevopsCA2q1
+  533  cd DevopsCA2q1
+  534  ls
+  535  git add .
+  536  git commit -m "yml and html"
+  537  git push -u origin main
+  538  cd .git
+  539  ls
+  540  cd .workflows
+  541  cd ..
+  542  cd .github
+  543  mkdir .github
+  544  ls
+  545  cd .github
+  546  mkdir .workflows
+  547  ls
+  548  rmdir .workflows
+  549  mkdir workflows
+  550  cd ..
+  551  ls
+  552  mv ./cicd.yml ./.github 
+  553  ls
+  554  cd .github
+  555  ls
+  556  mv ./cicd.yml ./workflows 
+  557  cd workflows
+  558  ls
+  559  cd ..
+  560  git add .
+  561  git commit -m "added workflows"
+  562  git push -u origin main
+  563  nano index.html
+  564  git add .
+  565  git commit -m "changed html"
+  566  git push -u origin main
+  567  git reset -hard
+  568  git reset --hard
+  569  git pull
+  570  git pull origin main
+  571  git config pull.rebase true
+  572  git pull origin main
+  573  ls
+  574  nano index.html
+  575  git add.
+  576  git add .
+  577  git commit -m origin main
+  578  git commit -m "changed index"
+  579  git push origin main
+  580  nano index.html
+  581  git add .
+  582  git commit -m "changed index 2"
+  583  git reset --hard
+  584  nano index.html
+  585  git pull
+  586  git pull origin main
+  587  git push origin main
+  588  git reset --hard
+  589  git reset
+  590  git status
+  591  git pull
+  592  nano index.html
+  593  git add .
+  594  git commit -m "changed index 2"
+  595  git push -u origin main
+  596  nano index.html
+  597  git add .
+  598  git commit -m "changed index 3"
+  599  git push -u origin main
+  600  ls
+  601  git pull
+  602  nano index.html
+  603  git add .
+  604  git commit -m "changed index 4"
+  605  git push -u origin main
+  606  whoami > Me.txt
+  607  history > History.txt
+  608  git add .
+  609  git commit -m "me and history"
+  610  git push -u origin main
+  611  ls
+  612  cd ..
+  613  git clone git@github.com:pearse1104/devopsCA2q2.git
+  614  ls
+  615  cd devopsCA2q2
+  616  ls
+  617  mv ./bash-ci.yml ../DevOpsCA2q2
+  618  mv ./hello.sh ../DevOpsCA2q2
+  619  mv ./index.html ../DevOpsCA2q2
+  620  ls
+  621  cd ..
+  622  ls
+  623  cd DevOpsCA2q2
+  624  ls
+  625  rm DevOpsCA2q2
+  626  rm index.html
+  627  git clone https://github.com/cillian-murphy640/DevOpsCA2q2.git
+  628  cd devopsCA2Q2
+  629  ls
+  630  cd devopsCA2q2 
+  631  mv ./bash-ci.yml ../DevOpsCA2q2
+  632  git pull
+  633  ls
+  634  cd ..
+  635  rm devopsCA2q2
+  636  rmdir devopsCA2q2
+  637  rm -rf devopsCA2q2
+  638  git clone git@github.com:pearse1104/devopsCA2q2.git
+  639  ls
+  640  cd devopsCA2q2
+  641  ls
+  642  mv ./bash-ci.yml ../DevOpsCA2q2
+  643  mv ./hello.sh ../DevOpsCA2q2
+  644  mv ./index.html ../DevOpsCA2q2
+  645  ls
+  646  cd ..
+  647  cd DevOpsCA2q2
+  648  ls
+  649  mkdir .github
+  650  cd .github
+  651  mkdir workflows
+  652  cd ..
+  653  mv ./bash-ci.yml ./.github/workflows
+  654  git add .
+  655  git commit -m "files from pearse"
+  656  git push -u origin main
+  657  cd ..
+  658  rm -rf devopsCA2q2
+  659  rm -rf DevOpsCA2q2
+  660  git clone git@github.com:pearse1104/devopsCA2q2.git
+  661  git clone git@github.com:cillian-murphy640/DevOpsCA2q2.git
+  662  cd devopsCA2q2
+  663  mv ./bash-ci.yml ./.github/workflows
+  664  mv ./bash-ci.yml ../DevOpsCA2q2
+  665  mv ./hello.sh ../DevOpsCA2q2
+  666  mv ./index.html ../DevOpsCA2q2
+  667  cd ..
+  668  cd DevOpsCA2q2
+  669  ls
+  670  mkdir .github
+  671  cd .github
+  672  mkdir workflows
+  673  cd ..
+  674  mv ./bash-ci.yml ./.github/workflows
+  675  ls
+  676  git add .
+  677  git commit -m "files from pearse"
+  678  git push -u origin main
+  679  nano index.html
+  680  nano hello.sh
+  681  nano index.html
+  682  nano hello.sh
+  683  git pull
+  684  nano index.html
+  685  nano hello.sh
+  686  git add .
+  687  git commit -m "changed files"
+  688  git push -u origin main
+  689  nano hello.sh
+  690  git add .
+  691  git commit -m "fixed .sh"
+  692  git push -u origin main
+  693  nano hello.sh
+  694  nano index.html
+  695  git add .
+  696  git commit -m "only index changed"
+  697  git push -u origin main
+  698  nano hello.sh
+  699  git add .
+  700  git commit -m "changed sh 2"
+  701  git push -u origin main
+  702  nano hello.sh
+  703  ls
+  704  bash hello.sh
+  705  git pull
+  706  git branch BASH-CI
+  707  git checkout BASH-CI
+  708  nano hello.sh
+  709  git add .
+  710  git commit -m "changed to BASH-CI branch"
+  711  git push -u origin main
+  712  git push -u origin BASH-CI
+  713  checkout main
+  714  git checkout main
+  715  nano hello.sh
+  716  git add .
+  717  git commit -m "test with main and bash-ci branch"
+  718  git push -u origin main
+  719  git merge BASH-CI
+  720  checkout BASH-CI
+  721  git checkout BASH-CI
+  722  nano hello.sh
+  723  git add .
+  724  git commit "bash-ci push 2"
+  725  git commit -m "bash-ci push 2"
+  726  git push -u origin BASH-CI
+  727  git checkout main
+  728  git merge BASH-CI
+  729  git push -u origin main
+  730  whoami > Me.txt
+  731  history > History.txt
